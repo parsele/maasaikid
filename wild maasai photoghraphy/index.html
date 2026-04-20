@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Wild Maasai Photography and Safaris | Booking Platform</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="top-nav container">
+        <h1>Wild Maasai Photography and Safaris</h1>
+        <a class="nav-cta" href="#booking">Book Now</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-content container">
+        <p class="eyebrow">Capture. Explore. Experience.</p>
+        <h2>Photography Journeys Across the Maasai Wilderness</h2>
+        <p>
+          Join guided safari and photography tours designed for nature lovers,
+          wildlife storytellers, and adventure seekers.
+        </p>
+        <a class="btn-primary" href="#experiences">View Experiences</a>
+      </section>
+
+      <section id="experiences" class="section container">
+        <div class="section-heading">
+          <h3>Featured Experiences</h3>
+          <p>Select an experience and reserve your spot in minutes.</p>
+        </div>
+        <div id="experienceGrid" class="card-grid"></div>
+      </section>
+
+      <section id="booking" class="section section-alt">
+        <div class="container booking-layout">
+          <div class="booking-info">
+            <h3>Secure Your Safari Spot</h3>
+            <p>
+              Fill in your details and we will confirm your booking package and
+              next steps by email.
+            </p>
+            <p class="whatsapp-row">
+              WhatsApp URL:
+              <a
+                class="whatsapp-link"
+                data-whatsapp-link
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Open WhatsApp chat"
+                >https://wa.me/</a
+              >
+            </p>
+            <ul>
+              <li>Small groups for immersive wildlife moments</li>
+              <li>Professional photo guidance in the field</li>
+              <li>Flexible packages for beginners and experts</li>
+            </ul>
+          </div>
+          <form id="bookingForm" class="booking-form">
+            <h4>Book Your Adventure</h4>
+            <label>
+              Full Name
+              <input type="text" name="fullName" required />
+            </label>
+            <label>
+              Email Address
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              Phone Number
+              <input type="tel" name="phone" required />
+            </label>
+            <label>
+              Select Experience
+              <select name="experienceId" id="experienceSelect" required></select>
+            </label>
+            <label>
+              Preferred Date
+              <input type="date" name="date" required />
+            </label>
+            <label>
+              Number of Guests
+              <input type="number" name="guests" min="1" max="12" value="1" required />
+            </label>
+            <label>
+              Notes
+              <textarea
+                name="notes"
+                rows="4"
+                placeholder="Any dietary, accessibility, or special requests?"
+              ></textarea>
+            </label>
+            <button type="submit" class="btn-primary">Confirm Booking</button>
+            <p id="formMessage" class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="section-heading">
+          <h3>Booking Dashboard</h3>
+          <p>Review and manage all submitted bookings.</p>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Booking ID</th>
+                <th>Guest</th>
+                <th>Experience</th>
+                <th>Date</th>
+                <th>Guests</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="bookingsTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>
+          <strong>Wild Maasai Photography and Safaris</strong> - Booking
+          Platform
+        </p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
